@@ -1,0 +1,49 @@
+The Pessimism of the Scientists 51
+
+different ways, this is the meaning of the second law of thermo-
+dynamics.
+
+This law was discovered early in the nineteenth century as a
+result of observations of pumps. It was observed that heat transfers
+only in one direction: from a warmer object to a cooler object. This
+heat transfer can perform work, but once performed, the heat will
+not flow from the cooler object back to the warmer object, so the
+work cannot be done again. In short, there is directionality in heat loss.
+
+Consider a textbook example of a weight suspended by a rope on
+a pulley. The man holding the other end of the rope grows tired, and
+he lets go of the rope. The weight drops to the floor, and its impact
+briefly spreads heat (speeded-up molecules) throughout the floor.
+The weight is now sitting on the floor. A constant temperature for
+the weight, air, and floor is achieved when the overall temperature is
+in equilibrium —a condition of randomness, meaning a random distri-
+bution of heat within the confines of the room.
+
+If the temperature of the room, floor, and weight is now in
+equilibrium, the second law of thermodynamics states that the
+weight will not suddenly rise to the ceiling because of the energy sup-
+plied by the room, with the room somehow spontaneously growing
+colder, and with the decrease in room heat taking the form of a gust
+of wind that suddenly lifts the weight, warming it in the process.” In
+short, heat is spontaneously transferred only from the warmer object
+to the cooler. “Henry A. Bent, a chemist at the University of Min-
+nesota, has made calculations which show that it is more tikely for a
+tribe of wild monkeys, punching randomly on a set of typewriters, to
+turn out Shakespeare’s complete works fifteen quadrillion times in
+succession without error than is the conversion at room temperature
+of one calorie of thermal energy to work.”2!
+
+So far, the second law of thermodynamics does not appear to be
+the foundation of a new worldview. But it is. It is the foundation of a
+powerful, intellectually compelling worldview, one which is radically
+pessimistic.
+
+20. Cf. Stanley W. Angrist and Loren G. Helper, Order and Chaos: Laws of Energy
+and Entropy (New York: Basic Books, 1967), pp. 149-50.
+
+21, Ibid., pp. 150-51. I think Prof, Bent invented this off the top of his head; in
+reading his comment in the original, I find no discussion of his actual calculations.
+But it does give the reader some indication of just bow universal in scope scientists
+believe the second law of thermodynamics to be. See Harry A. Bent, The Second Law
+(New York: Oxford University Press, 1965).
+

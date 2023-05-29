@@ -1,0 +1,45 @@
+What You Should De 149
+
+Barry Goldwater's ill-fated presidential campaign in 1964.
+Viguerie was able to recognize something early on: Goldwater
+had generated more small donations than any presidential candi-
+date in modern times. There were a lot of “true believers” out
+there on the grass roots level. He was wise enough to gain access
+to those early “new right” grass roots lists.
+
+With those lists he was able to make a technological end run
+for conservative and Christian causes. The fruit of nearly two dec-
+ades of labor became evident in 1980 when Viguerie’s “new right”
+lists helped usher in “The Reagan Revolution.”
+
+There are limits to Viguerie’s lists, however. The biggest prob-
+Jem is their size. Because over the years he has collected so many
+names, small campaigns really cannot afford to use his services.
+
+So two of Viguerie’s former employees, Larry Pratt, a Wash-
+ington lobbyist and a former member of the Virginia State
+Assembly, and computer whiz Frank Slinkman spent two years
+designing and redesigning a mailing list program to meet the
+needs of local candidates. They designed the program for the
+TRS-80 Model I, but they soon upgraded it for the Model III,
+and the IBM. The program is called POLSYS.
+
+Each POLSYS floppy disk can store more than 1,000 names,
+and under each name there are a staggering number of
+“user-defined variables.” Among these are two telephone num-
+bers, spouse’s first name, precinct (four-digit variable), 38 indi-
+vidualized codes, eight “yes-no” variables, and contribution data
+such as amount, date, and source.
+
+Now just consider for a moment what this little program pro-
+vides Christians in the mainstream of political action. You can
+identify supporters instantly or scan the list for everyone who has
+given more than $50 since a certain date. The contribution file
+can absorb any number of entries, so you can contact people who
+have contributed to your campaigns five times, made five $15 con-
+tributions, or whatever.
+
+The 38 individualized codes might identify the person on the
+list as a media representative, newsletter writer, Kiwanis member,
+Baptist, Presbyterian, Lions Club member and so forth. The
+

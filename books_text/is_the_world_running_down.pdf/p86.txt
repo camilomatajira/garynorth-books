@@ -1,0 +1,49 @@
+50 IS THE WORLD RUNNING DOWN?
+
+organisms), other processes are taking place that decrease the order of
+nature (for example, the cvaporation of water or the decay of organisms).
+The overall effects of the latter processes appear greater than of the former
+in the part of the universe we observe.
+
+Another way in which the second law is stated is: In any spontaneous
+change the amount of free energy available decreases. This is onc way of saying that
+natural processes go downhill. A familiar example of the second law is that
+heat cannot pass from a colder to a hotter body without the action of some
+external agency.® (Emphases in original.)
+
+The authors have covered their academic backsides with the
+qualification, “in the part of the universe we observe.” They do not
+explicitly argue that for every local decrease in disorder (decrease in
+entropy) there must be an even greater increase in disorder for the
+universe as a whole. They just state that in any part of the universe we
+observe, this is what we find. Rifkin universalizes the process; so, for
+that matter, do most other scientists. They have done so ever since
+Rudolph Clausius first formulated the second law in 1850.
+
+A textbook account informs the student that when a gas is in
+equilibrium, with its molecules randomly bouncing against the walls
+of a container—a container through which energy does not flow (a
+hypothetical condition that is never achieved in the real world)! —
+the experimenter can draw some rigorously scientific conclusions.
+The second law officially applies only to this hypothetical and imposst-
+ble condition: a perfectly closed system in equilibrium. This is why
+the main branch of the science of thermodynamics is called eguilib-
+rium thermodynamics. This is the thermodynamics of the textbooks.
+
+A gas is capable of producing work under certain conditions,
+meaning that it can lift a weight or move an object in a particular
+direction or heat a room. To get a container of gas that is in equilib-
+rium to do this, a spark or some other external catalyst is introduced.
+This destroys the original equilibrium condition of the gas. After this
+energy-releasing change has taken place, the new equilibrium condi-
+tion of the gas or its resulting chemical products will be capable of
+less work. While scientists can state this principle of physics in many
+
+18. Charles W. Keenan and Jesse H. Wood, General College Chemistry (3rd ed.;
+New York: Haxper & Row, 1966), p. 420.
+
+19. The technical term for such a container is an adiabatic wall. On the uscful-
+ness of the concept, despite the fact that such a condition is impossible to achieve,
+see Don CG, Kelly, Thermodynamics and Statistical Physics (New York: Academic Press,
+1973), p. 6.
+

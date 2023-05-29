@@ -1,0 +1,50 @@
+MISSION: UNDERCOVER RADIO 225
+
+They will need short range tactical facilities, and that may
+also inchide scanners to listen in on the communications of
+“the other side.” Chances are they will need medium range
+communications with other units deployed in their operation,
+as well as long range communications for keeping in contact
+with a headquarters unit.
+
+Frequencies for all of this would have to be chosen, along
+with the designs of all of the systems and antennas to be used,
+modes of operation (AM, SSB, FM, CW, RITY, or other
+non-voice modes), and the specific equipment to be
+employed. The equipment, in addition to scanners, would
+typically be comprised of transmitters, receivers, direction
+finders, power supplies, handhelds or backpack units, mobile/
+base units, radar, and even countermeasure devices (radio
+jamming gear).
+
+Schedules, based upon propagation factors, have to be
+established for long range communications. Codes and
+cyphers would probably be required. Instruction in equip-
+ment operation and communications security techniques are
+a must. Information on antenna orientation and even data on
+standard time and frequency stations must be included in the
+material provided,
+
+And, of course, the equipment itself would have to be ob-
+tained, modified (if necessary), tested, and checked out for
+proper operation, calibration, and spare parts. It is then packed
+safely along with basic trouble-shooting data.
+
+Equipment
+
+The hardware for such an operation would generally con-
+sist of a mix of commercial and military surplus items—the
+same as most of the other iterns which will be used on the mis-
+sion. All are suited to the exacting needs of the operation and
+within the budget allocated for the purpose.
+
+Some of the military surplus equipment which is popu-
+larly sent into the field with considerable success includes the
+URG-68,) AN/GRC-84, ’87, "109, and the AN/VRC-34 (all of
+
+i. The AN/URC-68 is a military surplus combination UHF-AM/
+VHF-FM transceiver with a capability of voice or GW operation on 3
+crystal controlled channels in each band. There’s an emergency frequency
+in each band and a beacon mode on cach emergency channel which permits
+automatic swept tone continuous transmission on either or both channels.
+

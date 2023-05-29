@@ -1,0 +1,16 @@
+taxes, 3, 9
+tithe, 3, 6, 9, 40
+tribes, 30
+
+warlordism, 3
+Welfare, 8
+
+Index
+
+Westminster Assembly, 11
+wrath, 12
+
+yoking, 14-15
+
+77
+

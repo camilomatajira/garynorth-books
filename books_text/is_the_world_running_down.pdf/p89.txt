@@ -1,0 +1,52 @@
+The Pessimism of the Sctentists 53
+
+Claustus’ Theory
+
+Rudolph Clausius formulated an early statement of the second
+Jaw in 1850, and he specifically called it the second law of thermo-
+dynamics.¥ He also invented the word entropy.4 He argued that
+whenever there ts a closed system, it is either in a random equilib-
+rium state, or else it becomes increasingly random. He called this
+equilibrium state entropy. Entropy is therefore a characteristic of a phys-
+ical system. The lower the entropy of a closed system, the greater the
+order. A textbook puts Clausius’ law in bold face: “The entropy of
+an isolated system never decreases. This statement is generally re-
+ferred to as the entropy principle.” Another physicist states that “the
+entropy of a closed system tends to remain constant or to in-
+crease.” In short, the road to universal randomness is a one-way
+street.
+
+Maybe. Why maybe? Because of the outside possibility that at
+some point in the future, the universe may begin to contract. That
+would decrease entropy by decreasing the number of possible states
+for matter. Like a collection of marbles in a shrinking box, the num-
+ber of different locations possible for any given marble would be re-
+duced. The system as a whole would become less random. Thus, a
+cautious physicist writes: “Fifty years ago it was common to say that
+the entropy of the universe is increasing, which may very well be
+true. This is a cosmological question. The ‘Big Bang’ models of the
+expansion of the universe imply an increase in the entropy at the
+present epoch. If the universe contracts at a later epoch, the entropy
+will probably decrease.”?”? Popular writer (and chemist) Isaac
+Asimov warns: “On the basis of our observations and experiments
+we can say exactly nothing about the relationship between entropy
+and a contracting universe.” We are free to suppose that entropy
+will decrease during contraction, he says; but this implies that we
+are equally free to suppose that it does not.
+
+In any case, today it seems unlikely that there is sufficient matter
+in the universe to enable it to contract in the future. But why does it
+
+23. Isaac Asimov, Understanding Physics: Motion, Sound, and Heat, p. 230.
+
+24. Ibid., p. 231.
+
+25, Kelly, Thermodynamics and Statistical Physics, p. 119.
+
+26. Charles Kittel, Thermal Physics (New York: Wiley, 1969), p. 61.
+
+27. Bid., p. 65.
+
+28. Isaac Asimov, A Choice of Catastrophes: The Disasters That Threaten Our World
+(New York: Simon & Schuster, 1979), p. 57.
+

@@ -1,0 +1,42 @@
+66 THE COASE THEOREM
+
+as if such concepts had scientific validity in a world of subjec-
+tivist economic analysis. Please forgive the following; it was
+written by an economist:
+
+Optimal policies are defined as those that minimize the social
+loss from crime. That loss depends upon the net damage to
+victims; the resource costs of discovering, apprehending, and
+convicting offenders; and the costs of punishment itself. These
+components of the loss, in turn, depend upon the number of
+criminal offenders, the probability of apprehending and con-
+victing offenders, the size and form of punishments, the potential
+legal incomes of offenders, and several other variables. The
+optimal supply of criminal offenses - in essence, the amount of
+crime - is then determincd by selecting values for the probability
+of conviction, the penalty, and other variables determined by
+society that minimize the social loss from crime. Within this
+framework, theorems are derived that relate the optimal proba-
+bility of conviction, the optimal punishments, and the optimal
+supply of criminal offenses to such factors as the size of the
+damages from various types of crimes, changes in the overall
+costs of apprehending and convicting offenders, and differences
+in the relative responsiveness of offenders to conviction proba-
+bilities and to penalties.*
+
+This all sounds so scientific, but it is all spurious if economics
+does not allow the interpersonal comparison of subjective utili-
+ties or the aggregating of interpersonal utilities, which it docs
+not. But sophisticated, intellectually rigorous analyses such as
+this certainly do increase the likelihood of academic tenure and
+personal career advancement for those who get such things
+published — an employment guarantee that some people (myself
+included) regard as less than socially optimal.’
+
+9. William M. Landes, in Gary S. Becker and William M. Landes (eds.), Essays in
+the Economics of Crime and Punishment (New York: National Bureau of Economic
+Research, 1974), p. xiv. Each of the five authors who contributed the book's six
+essays was at the time a professor al the University of Chicago.
+
+10. Cf. Robert A. Nisbet, “The Permanent Professors: A Modes! Proposal,” Public
+

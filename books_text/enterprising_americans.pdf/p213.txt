@@ -1,0 +1,43 @@
+188 . THE ENTERPRISING AMERICANS
+
+a defect that men of the time hoped to overcome by the develop-
+ment of the “harmonic telegraph,” a device for sending several
+pitches over a wire simultaneously.
+
+It was while tinkering to solve the problem of simultaneous mes-
+sages that the second great figure of the electrical era, Alexander
+Graham Bell, came on stage. A Scottish student of phonetics, Bell
+had made a providential recovery from tuberculosis in the clear air
+of Canada. Daring the climate of rainy Boston, whither he had been
+invited by the board of education, he took over the teaching of deaf-
+mutes in a local school. It so happened that two Boston capitalists,
+Gardiner G, Hubbard and Thomas Sanders, each had a deaf child.
+Impressed by Bell’s personality, the two capitalists not only sent
+their children to him for help (he was later to marry, deaf Mabel
+Hubbard) but also decided to back him in the race to beat Western
+Union in devising a usable harmonic telegraph. Living in Sanders’
+mother’s home, Bell went to work with electromagnets and dia-
+phragms in the attempt to vary musical pitches over a telegraph
+line in such a way that they would not interfere with each other.
+But in the back of his mind was something else: he wanted to “make
+metal talk.”
+
+Bell’s notion was that if he varied spoken words in intensity close
+to a sensitive diaphragm, the corresponding variations in air density
+could be turned into electrical impulses that would emerge at the
+other end of a wire to be transformed by electromagnetic vibration
+back into human speech. In conducting his experiments he was
+operating pretty much in the dark: he was even reported as vibrat-
+ing the ear of a corpse in front of an electrical circuit. Serendipity
+—or discovery by accident—eventually led him to his goal. Work-
+ing on receivers in one room while his assistant, Thomas A. Watson,
+was testing transmitter ideas in another, Bell heard something prom-
+ising come over the wire. Rushing in upon Watson, he shouted,
+“What did you do?” Watson hadn’t done anything more than pluck
+a piece of vibrating wire that lay close to the magnetized telegraph
+circuit that led from his room to Bell’s. But this time the make-and-
+break points of a transmitter spring had become accidentally welded
+together—and a noise that was tantalizingly close to human speech
+had emerged at Bell’s end of the fused circuit. Further experiment-
+ing with the transmitter turned the noise into authentic words, and
+

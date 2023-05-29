@@ -1,0 +1,48 @@
+MISSION: UNDERCOVER RADIO 227
+
+On the other hand, unlicensed “numbers” stations have
+been around for years now and pass their traffic right out
+where everybody can hear them. Obviously, they don’t cause
+interference and haven't had much to worry about. There are
+certain frequencies within the HF, VHF, and UHF bands
+which are somewhat out-of-the-way, as it were, and upon
+which some have operated without-heing detected (or at least
+without being hassled) on a regular basis.
+
+For instance, 13.560 MHz has been selected throughout
+the world as a junk frequency, relegated for authorized use for
+non-communications devices within the indusirial, scientific,
+and medical communities, Jike arc welding machines. Since
+those who are authorized to use the frequency do so on an “in-
+terference expected” basis, nobody of any consequence
+monitors the frequency, and nobody complains about what
+goes on there! As a result, it has been long used for tactical
+and surreplitious voice and non-voice long-range com-
+munications systerns. Other junk frequencies set aside for
+similar purposes include 27120 MHz (lying between CB
+channels 13 and 14), and 40.68 MHz (the FCC recently gave
+the go-ahead for alarm and control devices to operate on this
+latter frequency, which units can be operated minus a license
+and meet certain technical specifications.
+
+There are all sorts of nooks and crannies tucked away
+around the communications spectrum which have been pressed
+into service at one time or another by those who wish to
+operate without licenses and hassles and for reasons known
+best to themselves. You can hear loads of them on any
+scanner—33.12 MHz, 49.3 MHz, 154.456 MHz, 173.396
+MHz. The listing is lengthy and there are also many places
+below 25 MHz which have traditionally provided a safe haven
+for undercover communicators —2.065 MHz, 6.522 MHz,
+22.124 MHz, and the rest.
+
+The selection of operating frequencics for this purpose is a
+study within itself, and it deserves an in-depth analysis; a story
+of its own discussing how frequencies allocated to various radio
+services (including Amateur) have been used. In the October,
+1982, issue of Popular Communications, I've explored this and
+tell you about 90 to 100 specific “back roads” hidden frequen-
+cies and also “mainstream” frequencies (where things are hid-
+den while out in the open). [’ve explained the whys and
+wherefores of selecting various frequencies between 2 and 470
+
